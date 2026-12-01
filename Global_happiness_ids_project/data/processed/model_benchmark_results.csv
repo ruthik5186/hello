@@ -1,5 +1,0 @@
-Model Name,Test R² (Accuracy),Test RMSE,Test MAE
-Random Forest Regressor,0.7885,0.5072,0.393
-Gradient Boosting Regressor,0.7794,0.518,0.404
-Linear Regression (OLS Baseline),0.7284,0.5748,0.4419
-Ridge Regression (alpha=1.0),0.7283,0.5749,0.442
